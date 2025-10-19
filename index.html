@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dave Costillas | Portfolio</title>
+</head>
+<body id="Home" style="font-family: monospace; margin: 0; padding: 0; background:linear-gradient(120deg, #9FADFB, #4A5CFF)" href="#1">
+
+    <!--Header Section (my title, and navigation links)-->
+    <header style="text-align: center;">
+        <!-- Top blue header -->
+        <div style="background-color: #3153FF; padding: 25px 0; ">
+            <h1 style="margin: 0;">Dave C. Costillas</h1>
+            <p style="margin: 0;">Aspiring Front End Developer | Creative Designer</p>
+        </div>
+    </header>    
+
+        <!--I seperate these so i have blue on the top of header and darkish blue on bottom of the header.-->
+        <!--You also noticed that this part is dont include this in the header tag because i want to used sticky position if i put it inside the header tag, the position sticky wouldn't work at all-->
+        <!--but this part is still under the header(bottom header)-->
+        <div style="background-color: #334ABC; box-shadow: 0px 7px 10px 0px #333a5cc5; border-radius: 0px 0px 20px 20px; position: sticky; top: 0; z-index: 1000; text-align: center;">
+            <nav style="padding: 15px 0;">
+                <a href="#Home" style="color: white; text-decoration: none; margin: 0 20px;"
+                   onmouseover="this.style.color='#AAB4FF'"
+                   onmouseout="this.style.color='white'">Home</a>
+                <a href="#About" style="color: white; text-decoration: none; margin: 0 20px;"
+                   onmouseover="this.style.color='#AAB4FF'"
+                   onmouseout="this.style.color='white'">About</a>
+                <a href="#Projects" style="color: white; text-decoration: none; margin: 0 20px;"
+                   onmouseover="this.style.color='#AAB4FF'"
+                   onmouseout="this.style.color='white'">Projects</a>
+                <a href="#Contact" style="color: white; text-decoration: none; margin: 0 20px;"
+                   onmouseover="this.style.color='#AAB4FF'"
+                   onmouseout="this.style.color='white'">Contact</a>
+            </nav>
+        </div>
+    
+
+    <!--Main part of the code-->
+    <main>
+        <!--Section1 (Home page)-->
+        <section style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; text-align: center; padding: 20px;">
+    <img src="dave.png" alt="Cs Student na pogi"
+         style="background-color: #3153FF; border-radius: 20px; width: min(80vw, 350px); height: auto; margin: 20px; transition: all 0.3s ease; transform: scale(1); box-shadow: 0px 7px 10px 0px #000000fd;"
+         onmouseover="this.style.transform='scale(1.05)'"
+         onmouseout="this.style.transform='scale(1)'">
+
+    <p style="font-size: clamp(14px, 2vw, 20px); width: min(90vw, 700px); line-height: 1.6; margin: 10px;">
+        Hello everyone! I’m Dave C. Costillas, a first-year BSCS (Bachelor of Science in Computer Science)
+        student at Westbridge Institute of Technology Inc. in Banlic, Cabuyao. I chose this course because
+        I’m really into the tech industry. I already have some experience in coding and a bit of designing,
+        and I also know my way around hardware — like fixing computers, gadgets, or pretty much anything I
+        can get my hands on. That’s why I took this course — it aligns perfectly with my dreams.
+    </p>
+</section>
+
+
+        <!--Section2 (About page), this html skeleton part may change.-->
+        <section id="About" style="display: flex; flex-direction: column; align-items: center;">
+    <div style="width: 97%; background-color: #333A5C; text-align: center; border-radius: 20px; box-shadow: 0px 7px 10px 0px #333a5cbb;">
+        <h2 style="color: white; padding: clamp(10px, 2vw, 20px) 0; margin: 0; font-size: clamp(18px, 2.5vw, 28px);">ABOUT ME</h2>
+    </div>
+
+    <!-- Info content -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(250px, 40%, 500px), 1fr)); gap: clamp(10px, 2vw, 30px); width: 90%; max-width: 1200px; margin: clamp(20px, 4vw, 60px) auto;">
+        <div style="background-color: #3153FF; color: white; padding: clamp(15px, 2vw, 25px); border-radius: 20px; box-shadow: 0px 7px 10px 0px #333a5cbb;">
+            <h3 style="margin-bottom: clamp(8px, 1vw, 12px); font-size: clamp(16px, 1.5vw, 20px); font-weight: bold;">Personal Information</h3>
+            <p style="font-size: clamp(14px, 1.2vw, 16px); line-height: 1.6;">
+                <b style="color: #8dc2f3;">Name:</b> Dave C. Costillas<br>
+                <b style="color: #8dc2f3;">Age:</b> 18<br>
+                <b style="color: #8dc2f3;">Birthday:</b> December 08, 2006<br>
+                <b style="color: #8dc2f3;">Address:</b> Phase 3 Block 9 Lot 20<br>
+                <b style="color: #8dc2f3;">Contact:</b> Number: 0961 234 5678<br>
+                <b style="color: #8dc2f3;">Email:</b> davecostillas1@gmail.com <br>
+            </p>
+        </div>
+
+        <div style="background-color: #3153FF; color: white; padding: clamp(15px, 2vw, 25px); border-radius: 20px; box-shadow: 0px 7px 10px 0px #333a5cbb;">
+            <h3 style="margin-bottom: clamp(8px, 1vw, 12px); font-size: clamp(16px, 1.5vw, 20px); font-weight: bold;">Educational Backgrounds</h3>
+            <p style="font-size: clamp(14px, 1.2vw, 16px); line-height: 1.6;">
+                <b style="color: #8dc2f3;">Elementary:</b> Southville 1 Elementary School<br>
+                <b style="color: #8dc2f3;">Junior High:</b> Southville 1 Integrated National High School<br>
+                <b style="color: #8dc2f3;">Senior High:</b> Southville 1 Integrated National High School<br>
+                <b style="color: #8dc2f3;">College:</b> Westbridge Institute of Technology Inc.
+            </p>
+        </div>
+
+        <div style="background-color: #3153FF; color: white; padding: clamp(15px, 2vw, 25px); border-radius: 20px; box-shadow: 0px 7px 10px 0px #333a5cbb;">
+            <h3 style="margin-bottom: clamp(8px, 1vw, 12px); font-size: clamp(16px, 1.5vw, 20px); font-weight: bold;">Hobbies</h3>
+            <ul style="font-size: clamp(14px, 1.2vw, 16px); line-height: 1.6;">
+                <li>Playing video games</li>
+                <li>Coding and designing</li>
+                <li>Fixing gadgets and computers</li>
+                <li>Cats</li>
+            </ul>
+        </div>
+
+        <div style="background-color: #3153FF; color: white; padding: clamp(15px, 2vw, 25px); border-radius: 20px; box-shadow: 0px 7px 10px 0px #333a5cbb;">
+            <h3 style="margin-bottom: clamp(8px, 1vw, 12px); font-size: clamp(16px, 1.5vw, 20px); font-weight: bold;">Achievements</h3>
+            <ul style="font-size: clamp(14px, 1.2vw, 16px); line-height: 1.6;">
+                <li>IVMO 2023 Silver Medalist</li>
+                <li>IVMO 2024 Gold Medalist</li>
+                <li>National Math Vedic Bronze Medalist</li>
+                <li>National Math Vedic Meritt Awardee</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+       <!--Section3 (Projects)-->
+<section id="Projects" style="display: flex; flex-direction: column; align-items: center; margin-top: clamp(20px, 4vw, 60px);">
+    <!-- Header -->
+    <div style="width: 97%; background-color: #333A5C; text-align: center; border-radius: 20px; box-shadow: 0px 7px 10px 0px #333a5cbb;">
+        <h2 style="color: white; padding: clamp(10px, 2vw, 20px) 0; margin: 0; font-size: clamp(18px, 2.5vw, 28px);">PROJECTS</h2>
+    </div>
+
+    <!-- Project Grid -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(250px, 30%, 400px), 1fr)); gap: clamp(15px, 2vw, 30px); width: 97%; margin-top: clamp(15px, 2vw, 30px); text-align: center;">
+        <a href="https://vipdave009.github.io/Aso/" style="background-color: #3356FF; border-radius: 20px; padding: clamp(15px, 2vw, 25px); transition: all 0.3s ease; transform: scale(1); box-shadow: 0px 7px 10px 0px #333a5cbb; text-decoration: none;"
+             onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="Screenshot 2025-10-18 002116.png" alt="a1" style="width: 100%; border-radius: 15px;">
+            <p style="margin-top: clamp(8px, 1vw, 12px); color: rgb(255, 255, 255); line-height: clamp(18px, 2vw, 24px);">
+                PROJECT #1 : ASO page <br>
+                This is my first website i made for my first circle of group since grade 10, the page 
+                doesn't have responsive design yet but its a good start for me
+            </p>
+        </a>
+
+        <a href="https://vipdave009.github.io/Calculator/" style="background-color: #3356FF; border-radius: 20px; padding: clamp(15px, 2vw, 25px); transition: all 0.3s ease; transform: scale(1); box-shadow: 0px 7px 10px 0px #333a5cbb; text-decoration: none;"
+             onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="Screenshot 2025-10-18 001643.png" alt="a2" style="width: 80%; border-radius: 15px;">
+            <p style="margin-top: clamp(8px, 1vw, 12px); color: rgb(255, 255, 255); line-height: clamp(18px, 2vw, 24px);">
+                PROJECT #2 : Calculator <br>
+                I also made a calculator using html, css, and js(with help of ai), to make a
+                working calculator.
+            </p>
+        </a>
+
+        <a href="https://vipdave009.github.io/computer/" style="background-color: #3356FF; border-radius: 20px; padding: clamp(15px, 2vw, 25px); transition: all 0.3s ease; transform: scale(1); box-shadow: 0px 7px 10px 0px #333a5cbb; text-decoration: none;"
+             onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="image.png" alt="a3" style="width: 100%; border-radius: 15px;">
+            <p style="margin-top: clamp(8px, 1vw, 12px); color: rgb(255, 255, 255); line-height: clamp(18px, 2vw, 24px);">
+                PROJECT #3 : Computer website <br>
+                this website is about computer and it consists of many computer parts with descriptions
+                and this is where i put responsive design here and some still not fixed but i can do it
+                just lazy.
+            </p>
+        </a>
+    </div>
+</section>
+
+
+        <!-- Contact Me Section -->
+<section id="Contact" style="display: flex; flex-direction: column; align-items: center; margin-top: clamp(20px, 4vw, 60px);">
+    <div style="width: 97%; background-color: #333A5C; text-align: center; border-radius: 20px; box-shadow: 0px 7px 10px 0px #333a5cbb;">
+        <h2 style="color: white; padding: clamp(10px, 2vw, 20px) 0; margin: 0; font-size: clamp(18px, 2.5vw, 28px);">Contact Me</h2>
+    </div>
+
+    <!-- Contact Box -->
+    <div style="margin-top: clamp(20px, 4vw, 40px); background-color: #3356FF; padding: clamp(20px, 3vw, 30px); border-radius: 20px; width: clamp(300px, 90%, 400px); text-align: left; box-shadow: 0px 7px 10px 0px #333a5cbb;">
+        <p style="color: white; font-size: clamp(14px, 1.5vw, 16px); margin-bottom: clamp(10px, 2vw, 15px);">
+            If you’d like to get in touch, please fill out the form below:
+        </p>
+
+        <form action="#" method="post" style="margin: 0;">
+            <label for="name" style="color: white; font-weight: 500;">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name"
+                   style="width: 97%; padding: clamp(8px, 1.5vw, 10px); border: none; border-radius: 8px; background-color: #333A5C; color: white; margin-top: 3px;"
+                   required><br><br>
+
+            <label for="email" style="color: white; font-weight: 500;">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email"
+                   style="width: 97%; padding: clamp(8px, 1.5vw, 10px); border: none; border-radius: 8px; background-color: #333A5C; color: white; margin-top: 3px;"
+                   required><br><br>
+
+            <label for="number" style="color: white; font-weight: 500;">Number (optional):</label><br>
+            <input type="text" id="number" name="number" placeholder="Enter your number"
+                   style="width: 97%; padding: clamp(8px, 1.5vw, 10px); border: none; border-radius: 8px; background-color: #333A5C; color: white; margin-top: 3px;"><br><br>
+
+            <label for="message" style="color: white; font-weight: 500;">Message:</label><br>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message here"
+                      style="width: 97%; padding: clamp(8px, 1.5vw, 10px); border: none; border-radius: 8px; background-color: #333A5C; color: white; margin-top: 3px; resize: none;"
+                      required></textarea><br><br>
+
+            <input type="submit" value="Submit"
+                   style="background-color: #333A5C; color: white; border: none; padding: clamp(8px, 1.5vw, 10px) clamp(15px, 3vw, 25px); border-radius: 10px; cursor: pointer; display: block; margin: 0 auto;"
+                   onmouseover="this.style.backgroundColor='#4A5C8A'"
+                   onmouseout="this.style.backgroundColor='#333A5C'">
+        </form>
+    </div>
+</section>
+
+    </main>
+
+    <!--Footer-->
+    <footer style="background-color:#333A5C; color:white; text-align:center; padding:20px 0; border-radius:15px 15px 0 0; width:100%; margin-top: 20px; box-shadow: 10px 0px 20px 0px #333a5cbb;">
+        <h2 style="margin:0; font-size:20px;">| davecostillas1@gmail.com 2025 |</h2>
+        <p style="margin:5px 0 10px 0; font-size:14px;">SOCIAL MEDIAS LINKS</p>
+
+        <div>
+            <a href="https://www.facebook.com/dave.costillas.2024"
+               style="color:white; margin:0 10px; text-decoration:none;"
+               onmouseover="this.style.color='#AAB4FF'"
+               onmouseout="this.style.color='white'">Facebook</a>
+            <a href="https://www.instagram.com/costillasdave"
+               style="color:white; margin:0 10px; text-decoration:none;"
+               onmouseover="this.style.color='#AAB4FF'"
+               onmouseout="this.style.color='white'">Instagram</a>
+            <a href="https://www.youtube.com/@blacksky21gd63"
+               style="color:white; margin:0 10px; text-decoration:none;"
+               onmouseover="this.style.color='#AAB4FF'"
+               onmouseout="this.style.color='white'">Youtube</a>
+            <a href="https://github.com/VIPdave009"
+               style="color:white; margin:0 10px; text-decoration:none;"
+               onmouseover="this.style.color='#AAB4FF'"
+               onmouseout="this.style.color='white'">Github</a>
+        </div>
+    </footer>
+    
+    
+</body>
+</html>
+
+<!--NOTE: this skeleton may change due to designing using css-->
